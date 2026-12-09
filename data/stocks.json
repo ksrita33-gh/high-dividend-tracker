@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-09T15:20:25Z",
-  "vix": 20.83,
-  "vix_updated": "2026-12-09T15:20:25Z",
+  "updated": "2026-12-09T21:39:40Z",
+  "vix": 20.73,
+  "vix_updated": "2026-12-09T21:39:40Z",
   "stocks": [
     {
       "code": "8058.T",
@@ -5359,7 +5359,7 @@
       "dividend_yield": 5.32,
       "annual_dividend": null,
       "market_cap": null,
-      "per": 18.7585,
+      "per": 18.4285,
       "pbr": null,
       "operating_margin": null,
       "payout_ratio": null,
