@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22T09:25:31Z",
-  "vix": 17.61,
-  "vix_updated": "2026-12-22T09:25:31Z",
+  "updated": "2026-12-22T14:35:12Z",
+  "vix": 17.54,
+  "vix_updated": "2026-12-22T14:35:12Z",
   "stocks": [
     {
       "code": "8058.T",
@@ -385,7 +385,7 @@
       "equity_ratio": 33.94,
       "operating_cf": 813456000000.0,
       "week52_high": 1943.75,
-      "week52_low": 1349.0,
+      "week52_low": 1350.0,
       "ma25": 1605.06,
       "ma75": 1697.89,
       "revenue_trend": [
@@ -820,7 +820,7 @@
       "equity_ratio": 4.33,
       "operating_cf": 1220375000000.0,
       "week52_high": 1827.0,
-      "week52_low": 1176.75,
+      "week52_low": 1178.5,
       "ma25": 1660.54,
       "ma75": 1692.17,
       "revenue_trend": [],
@@ -1452,7 +1452,7 @@
       "equity_ratio": 59.06,
       "operating_cf": 473358000000.0,
       "week52_high": 7599.0,
-      "week52_low": 4869.0,
+      "week52_low": 4883.0,
       "ma25": 6759.88,
       "ma75": 7013.93,
       "revenue_trend": [
@@ -1543,7 +1543,7 @@
       "equity_ratio": 48.21,
       "operating_cf": 450963000000.0,
       "week52_high": 7704.0,
-      "week52_low": 4475.0,
+      "week52_low": 4498.0,
       "ma25": 6722.8,
       "ma75": 6983.7,
       "revenue_trend": [
@@ -1634,7 +1634,7 @@
       "equity_ratio": 76.91,
       "operating_cf": 264772000000.0,
       "week52_high": 3610.0,
-      "week52_low": 2098.5,
+      "week52_low": 2105.5,
       "ma25": 3126.5,
       "ma75": 3254.14,
       "revenue_trend": [
@@ -1816,7 +1816,7 @@
       "equity_ratio": 24.9,
       "operating_cf": 1369567000000.0,
       "week52_high": 6680.0,
-      "week52_low": 4455.0,
+      "week52_low": 4528.0,
       "ma25": 5365.64,
       "ma75": 5679.34,
       "revenue_trend": [
@@ -2180,7 +2180,7 @@
       "equity_ratio": 47.9,
       "operating_cf": 1041431000000.0,
       "week52_high": 7499.0,
-      "week52_low": 4618.0,
+      "week52_low": 4710.0,
       "ma25": 7114.52,
       "ma75": 6429.78,
       "revenue_trend": [
@@ -4910,7 +4910,7 @@
       "equity_ratio": 40.5,
       "operating_cf": 20649000000.0,
       "week52_high": 3970.0,
-      "week52_low": 1897.0,
+      "week52_low": 1919.0,
       "ma25": 2390.6,
       "ma75": 2529.52,
       "revenue_trend": [
@@ -5633,7 +5633,7 @@
       "equity_ratio": 37.58,
       "operating_cf": 224265000000.0,
       "week52_high": 4514.0,
-      "week52_low": 3082.0,
+      "week52_low": 3089.0,
       "ma25": 4028.48,
       "ma75": 4041.17,
       "revenue_trend": [
@@ -6619,7 +6619,7 @@
       "equity_ratio": 61.23,
       "operating_cf": 56522000000.0,
       "week52_high": 4905.0,
-      "week52_low": 3365.0,
+      "week52_low": 3448.0,
       "ma25": 4744.08,
       "ma75": 4439.17,
       "revenue_trend": [
@@ -6709,7 +6709,7 @@
       "roe": 28.171,
       "equity_ratio": 64.85,
       "operating_cf": 13283000000.0,
-      "week52_high": 533.0,
+      "week52_high": 528.0,
       "week52_low": 385.0,
       "ma25": 458.0,
       "ma75": 444.44,
@@ -7341,7 +7341,7 @@
       "equity_ratio": 68.22,
       "operating_cf": 8002000000.0,
       "week52_high": 1332.0,
-      "week52_low": 1029.0,
+      "week52_low": 1032.0,
       "ma25": 1274.88,
       "ma75": 1226.09,
       "revenue_trend": [
@@ -10245,7 +10245,7 @@
       "equity_ratio": 57.31,
       "operating_cf": 5742000000.0,
       "week52_high": 2268.0,
-      "week52_low": 1240.0,
+      "week52_low": 1245.0,
       "ma25": 1872.76,
       "ma75": 1980.18,
       "revenue_trend": [
